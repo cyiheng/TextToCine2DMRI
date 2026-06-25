@@ -126,5 +126,15 @@ The global inference `inference_full.py` allow to generate the full sequence fro
 If you use this code for your research, please cite our papers.
 
 ```
-TODO
+@INPROCEEDINGS{11515893,
+  author={Cao, Yiheng and Andrade-Miranda, Gustavo and Zhang, Jiatian and Sallé, Guillaume and Gao, Xin},
+  booktitle={2026 IEEE 23rd International Symposium on Biomedical Imaging (ISBI)}, 
+  title={Temporally Consistent and Controllable Video Generation of 2D Cine CMR via Latent Space Motion Modeling}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-4},
+  keywords={Modeling;Sequential analysis;Sequences;Printing;Training;Flow production systems;Diffusion models;Fluid flow;Biomedical imaging;Videos;Cine cardiac imaging;generative model;deep learning;data augmentation},
+  doi={10.1109/ISBI61048.2026.11515893}}
+
 ```
