@@ -30,7 +30,7 @@ pip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https
 pip install -r demo/demo_requirements.txt
 ```
 3. Download the pre-trained weights for the demo and place them in the `results/` folder：
-- Google Drive (not available yet, will update soon)
+- [Google Drive](https://drive.google.com/drive/folders/1yDmlnWRE6j7o9r8EibgN2MIyLa5w5Xp6?usp=sharing)
 - [Baidu](https://pan.baidu.com/s/1NybeuS2JwO1jjmhhTqm6KA?pwd=jeua)
 
 4. Run the gradio demo with the command:
